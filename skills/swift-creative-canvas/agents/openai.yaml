@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swift Creative Canvas"
+  short_description: "Build Pencil and Metal-powered drawing experiences"
+  default_prompt: "Use $swift-creative-canvas to design or implement this drawing or creative canvas feature."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swift Media & Audio"
+  short_description: "Build Apple audio, MIDI, and image pipelines"
+  default_prompt: "Use $swift-media-audio to implement or debug this media processing feature."

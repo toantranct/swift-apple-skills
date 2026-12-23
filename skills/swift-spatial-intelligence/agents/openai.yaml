@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swift Spatial Intelligence"
+  short_description: "Build AR, RealityKit, RoomPlan, camera, and Vision"
+  default_prompt: "Use $swift-spatial-intelligence to design or debug this spatial or camera intelligence feature."

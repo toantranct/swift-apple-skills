@@ -1,0 +1,31 @@
+{
+  "name": "swift-apple-skills",
+  "version": "1.0.0",
+  "description": "Focused agent skills for modern Swift and Apple platform development.",
+  "author": {
+    "name": "Toan Tran",
+    "url": "https://github.com/toantranct"
+  },
+  "homepage": "https://github.com/toantranct/swift-apple-skills",
+  "repository": "https://github.com/toantranct/swift-apple-skills",
+  "license": "MIT",
+  "keywords": ["swift", "swiftui", "ios", "macos", "visionos", "agent-skills"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Swift Apple Skills",
+    "shortDescription": "Modern Swift and Apple platform guidance",
+    "longDescription": "Ten focused skills for SwiftUI, concurrency, data, maps, media, spatial computing, games, on-device AI, system integration, and creative apps.",
+    "developerName": "Toan Tran",
+    "category": "Developer Tools",
+    "capabilities": ["Read"],
+    "websiteURL": "https://github.com/toantranct/swift-apple-skills",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Review this Swift app and route the work to the right skill.",
+      "Modernize this SwiftUI feature for its deployment target.",
+      "Diagnose this Swift concurrency error safely."
+    ],
+    "brandColor": "#F05138"
+  }
+}

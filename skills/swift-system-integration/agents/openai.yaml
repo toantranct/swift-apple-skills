@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swift System Integration"
+  short_description: "Handle capabilities, widgets, performance, and system APIs"
+  default_prompt: "Use $swift-system-integration to configure or debug this Apple system integration."

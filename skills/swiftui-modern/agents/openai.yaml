@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modern SwiftUI"
+  short_description: "Build and review modern, accessible SwiftUI"
+  default_prompt: "Use $swiftui-modern to implement or review this SwiftUI feature with current APIs."

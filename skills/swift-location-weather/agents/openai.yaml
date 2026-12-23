@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swift Location & Weather"
+  short_description: "Build MapKit, Core Location, and WeatherKit features"
+  default_prompt: "Use $swift-location-weather to implement this maps, location, or weather feature."

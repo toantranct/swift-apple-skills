@@ -1,0 +1,31 @@
+{
+  "name": "swift-apple-skills",
+  "version": "1.0.0",
+  "description": "Focused agent skills for modern Swift and Apple platform development.",
+  "author": {
+    "name": "Toan Tran"
+  },
+  "repository": "https://github.com/toantranct/swift-apple-skills",
+  "license": "MIT",
+  "keywords": [
+    "swift",
+    "swiftui",
+    "ios",
+    "macos",
+    "visionos",
+    "realitykit",
+    "agent-skills"
+  ],
+  "skills": [
+    "./skills/swift-apple-platforms",
+    "./skills/swiftui-modern",
+    "./skills/swift-data-concurrency",
+    "./skills/swift-location-weather",
+    "./skills/swift-media-audio",
+    "./skills/swift-spatial-intelligence",
+    "./skills/swift-games",
+    "./skills/swift-foundation-models",
+    "./skills/swift-system-integration",
+    "./skills/swift-creative-canvas"
+  ]
+}

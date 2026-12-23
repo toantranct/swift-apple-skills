@@ -1,0 +1,22 @@
+name: Swift snippets
+on:
+  workflow_dispatch:
+  push:
+    paths: ["skills/**", "scripts/typecheck_snippets.py", ".github/workflows/snippets.yml"]
+permissions:
+  contents: read
+jobs:
+  typecheck:
+    runs-on: xcode-27
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ["1/5", "2/5", "3/5", "4/5", "5/5"]
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      SDK_VERSION: "27.0"
+    steps:
+      - uses: actions/checkout@v7
+      - run: xcrun swiftc --version
+      - run: python3 scripts/typecheck_snippets.py --verbose --shard ${{ matrix.shard }}

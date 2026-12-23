@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swift Data & Concurrency"
+  short_description: "Handle SwiftData, state, and Swift concurrency"
+  default_prompt: "Use $swift-data-concurrency to design or debug this data flow and concurrency problem."

@@ -1,0 +1,26 @@
+{
+  "name": "swift-apple-skills",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Toan Tran"
+  },
+  "metadata": {
+    "description": "Focused skills for Swift and Apple platform development."
+  },
+  "plugins": [
+    {
+      "name": "swift-apple-skills",
+      "description": "Modern SwiftUI, concurrency, data, media, spatial computing, games, and system integration guidance.",
+      "repository": "https://github.com/toantranct/swift-apple-skills",
+      "version": "1.0.0",
+      "author": {
+        "name": "Toan Tran"
+      },
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["swift", "swiftui", "ios", "macos", "visionos", "agent-skills"],
+      "tags": ["swift", "swiftui", "ios", "apple", "agent-skills"],
+      "source": "./"
+    }
+  ]
+}

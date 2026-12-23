@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swift Games"
+  short_description: "Build and optimize RealityKit games"
+  default_prompt: "Use $swift-games to design, implement, or optimize this Apple platform game."

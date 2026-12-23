@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swift Foundation Models"
+  short_description: "Use Apple on-device intelligence safely"
+  default_prompt: "Use $swift-foundation-models to implement this Apple Foundation Models or on-device ML feature."
